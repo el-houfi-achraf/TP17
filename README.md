@@ -4,6 +4,11 @@ Ce projet est un laboratoire pratique démontrant les différences de performanc
 
 L'objectif principal est d'illustrer pourquoi des technologies modernes comme **gRPC** privilégient Protobuf pour les communications réseau à haute performance.
 
+<img width="643" height="155" alt="image" src="https://github.com/user-attachments/assets/0ed52a0d-0d58-4e60-b70b-be47ecd337df" />
+
+<img width="774" height="85" alt="image" src="https://github.com/user-attachments/assets/48090ce5-51dc-428c-95f0-7a140a9cbaad" />
+
+
 ## 📋 Aperçu
 
 Le script génère une liste d'employés et la sérialise dans les trois formats. Il compare ensuite :
@@ -60,6 +65,4 @@ TP17/
 └── README.md             # Documentation
 ```
 
-## 📝 Auteur
 
-Projet réalisé dans le cadre du TP17.
