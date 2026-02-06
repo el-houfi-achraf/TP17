@@ -1,4 +1,4 @@
-# TP17 - Comparaison de Sérialisation : JSON vs XML vs Protobuf
+# Comparaison de Sérialisation : JSON vs XML vs Protobuf
 
 Ce projet est un laboratoire pratique démontrant les différences de performance et d'efficacité entre trois formats de sérialisation de données majeurs : **JSON**, **XML** et **Protocol Buffers (Protobuf)**.
 
